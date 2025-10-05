@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "author": "nam",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": -182.4, "left": 206.44, "attrs": {} },
+    { "type": "wokwi-lcd1602", "id": "lcd2", "top": -207.77, "left": -166.4, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 37.1, "left": -57.8, "attrs": {} }
+  ],
+  "connections": [
+    [ "lcd2:VSS", "esp:GND.1", "green", [ "v0" ] ],
+    [ "lcd2:VDD", "esp:3V3", "green", [ "v0" ] ],
+    [ "lcd2:V0", "pot1:SIG", "green", [ "v0" ] ],
+    [ "lcd2:RW", "esp:GND.2", "green", [ "v0" ] ],
+    [ "lcd2:RS", "esp:12", "cyan", [ "v0" ] ],
+    [ "lcd2:E", "esp:13", "green", [ "v0" ] ],
+    [ "lcd2:D4", "esp:14", "green", [ "v0" ] ],
+    [ "lcd2:D5", "esp:27", "green", [ "v0" ] ],
+    [ "lcd2:D6", "esp:26", "green", [ "v0" ] ],
+    [ "lcd2:D7", "esp:25", "green", [ "v0" ] ],
+    [ "lcd2:K", "esp:GND.3", "green", [ "v0" ] ],
+    [ "lcd2:A", "esp:3V3", "green", [ "v0" ] ],
+    [ "pot1:GND", "esp:GND.2", "black", [ "v0" ] ],
+    [ "pot1:VCC", "esp:3V3", "red", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
